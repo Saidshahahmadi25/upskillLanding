@@ -1,0 +1,10 @@
+img {
+    filter: grayscale(500%);
+}
+
+img:hover {
+    filter: grayscale(0);
+    filter: blur(10px);
+
+    filter: drop-shadow(16px 16px 20px red) invert(75%);
+}
